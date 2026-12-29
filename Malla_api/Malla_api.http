@@ -1,0 +1,36 @@
+@Malla_api_HostAddress = http://localhost:5295
+
+GET {{Malla_api_HostAddress}}/api/ads?q=toyota&category=vehicles&district=Colombo&min=1000000&max=20000000&condition=Used&verified=true&sort=price-asc&page=1&pageSize=20
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/ads/1
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/ads/1/similar?n=4
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/ads/featured
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/ads/latest?n=8
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/categories
+Accept: application/json
+
+###
+
+GET {{Malla_api_HostAddress}}/api/locations
+Accept: application/json
+
+###
